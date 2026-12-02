@@ -1,0 +1,5 @@
+Dataset/textile_dataset.csv
+SQL/*.db
+SQL/*.db-journal
+SQL/*.db-wal
+SQL/*.db-shm
